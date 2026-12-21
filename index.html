@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xiaoya Chang</title>
+<meta name="description" content="Xiaoya Chang — Postdoctoral Researcher at Aalto University. Machine-learned interatomic potentials, defects and color centers in diamond.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a64d2'/><text x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'>XC</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <nav class="wrap nav">
+    <a class="brand" href="#top">Xiaoya Chang</a>
+    <div class="links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Talks</a>
+      <a href="#education">CV</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- ============ Intro ============ -->
+  <section class="hero">
+    <!-- To add a photo: put photo.jpg in this folder and replace the div below with
+         <img class="avatar" src="photo.jpg" alt="Xiaoya Chang"> -->
+    <div class="avatar avatar-initials" aria-hidden="true">XC</div>
+    <div>
+      <h1>Xiaoya Chang</h1>
+      <p class="role">Postdoctoral Researcher · Multiscale Statistical and Quantum Physics<br>
+        Department of Applied Physics, Aalto University, Finland</p>
+      <p class="contact">
+        <a href="mailto:xiaoya.chang@aalto.fi">xiaoya.chang@aalto.fi</a>
+        <span class="sep">·</span>
+        <a href="https://scholar.google.com/citations?user=VoHh35YAAAAJ">Google Scholar</a>
+        <span class="sep">·</span>
+        <a href="https://orcid.org/0009-0009-1941-4602">ORCID</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/MushroomYa">GitHub</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="about">
+    <p>I use <strong>machine-learned interatomic potentials (MLIPs)</strong> and molecular dynamics to
+      discover and understand defects in materials. At Aalto University, working with
+      Prof.&nbsp;Tapio Ala-Nissila, I study point and extended defects in diamond: from new
+      interstitial <strong>color centers</strong> and nitrogen-related defect kinetics to the formation of
+      dislocation loops. Before that, during my Ph.D. at Beijing Institute of Technology, I developed
+      reactive MLIPs and data-efficient training workflows to study the thermal properties and
+      combustion of metal-based energetic materials.</p>
+    <p class="tags">
+      <span>MLIPs</span><span>Molecular dynamics</span><span>Defects &amp; color centers in diamond</span>
+      <span>Chemical-space exploration</span><span>Metal oxidation</span><span>Thermal properties</span>
+    </p>
+  </section>
+
+  <!-- ============ Research ============ -->
+  <section id="research">
+    <h2>Research</h2>
+
+    <article class="project">
+      <div class="project-head"><h3>Defects in diamond: from quantum point defects to dislocation loops</h3><span class="date">2025 – present</span></div>
+      <ul>
+        <li>Discovered new di- to octa-interstitial clusters via MLIP-driven annealing, including a five-interstitial color center C<sub>5A</sub> whose Debye–Waller factor (0.70) exceeds the interstitial-related 3H and IL1 centers.</li>
+        <li>Revealed how interstitials aggregate into planar defects and dislocation loops, and showed that loop formation is a first-order phase transition described by a Ginzburg–Landau free energy, transferable to iron.</li>
+        <li>Benchmarked from-scratch, fine-tuned foundation and zero-shot MLIPs on nitrogen-related defects, and revealed thermally activated N<sub>s</sub> reorientation and vacancy-capture kinetics.</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <div class="project-head"><h3>Representative structures for MLIP datasets</h3><span class="date">2023 – 2024</span></div>
+      <ul>
+        <li>A workflow combining local atomic descriptors and principal component analysis to minimize redundancy and data requirements of MLIP training sets, applied to reactive Al–Li/AP interfaces.</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <div class="project-head"><h3>Atomistic simulations of metal-based energetic materials</h3><span class="date">2019 – 2025</span></div>
+      <ul>
+        <li>MLIPs for size-dependent melting of boron nanoparticles and Li-doping effects in Al–Li alloys.</li>
+        <li>Reactive MLIPs revealing interfacial combustion and micro-explosion mechanisms of Al–Li alloys; fully resolved simulations of Al@AP composite fuels.</li>
+        <li>ReaxFF simulations of shock-induced oxidation of aluminum nanoparticles and an anisotropic energy-transfer model for combustion modes.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ Publications ============ -->
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="note"><sup>*</sup> corresponding author</p>
+
+    <h4>Preprints &amp; under review</h4>
+    <ol class="pubs" reversed>
+      <li><span class="title">Capturing subtle distortions and defect kinetics in diamond with machine-learned potentials.</span>
+        <span class="authors"><b>X. Chang</b><sup>*</sup>, Y. Wu, A. Hashemi, M. Karttunen, M. Alava, T. Ala-Nissila<sup>*</sup></span>
+        <span class="venue">Submitted, 2026</span></li>
+      <li><a class="title" href="https://arxiv.org/abs/2606.29055">Dislocation-loop formation is a first-order phase transition: a Ginzburg–Landau free energy parameterised from atomistic simulation of diamond and bcc iron.</a>
+        <span class="authors"><b>X. Chang</b>, A. Hashemi<sup>*</sup>, N. G. Cherati, M. Karttunen, A. Gali<sup>*</sup>, T. Ala-Nissila<sup>*</sup></span>
+        <span class="venue">arXiv:2606.29055 (2026), under review</span></li>
+      <li><a class="title" href="https://arxiv.org/abs/2606.19600">Machine-learning-driven kinetic discovery of carbon interstitial color centers in diamond.</a>
+        <span class="authors"><b>X. Chang</b>, N. G. Cherati, A. Hashemi<sup>*</sup>, M. Karttunen, A. Gali<sup>*</sup>, T. Ala-Nissila<sup>*</sup></span>
+        <span class="venue">arXiv:2606.19600 (2026), under review</span></li>
+    </ol>
+
+    <h4>Journal articles</h4>
+    <ol class="pubs" reversed>
+      <li><a class="title" href="https://doi.org/10.1016/j.fuel.2025.138160">Atomistic elucidation of micro-explosion combustion mechanism in Al–Li alloys.</a>
+        <span class="authors"><b>X. Chang</b>, Q. Chu, B. Tao, F. Du, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>Fuel</i> 412, 138160 (2026)</span></li>
+      <li><a class="title" href="https://doi.org/10.1039/d5cp00624d">Elucidating pressure dependence and combustion mechanisms of micro-scale composite propellants.</a>
+        <span class="authors">Y. Liu, D. Xiang, B. Tao, F. Du, M. Wen, Q. Chu, <b>X. Chang</b><sup>*</sup>, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>Phys. Chem. Chem. Phys.</i> 27, 9027 (2025)</span></li>
+      <li><a class="title" href="https://doi.org/10.1021/acs.jctc.4c00587">Minimizing redundancy and data requirements of machine learning potential: a case study in interface combustion.</a>
+        <span class="authors"><b>X. Chang</b>, D. Zhang, Q. Chu<sup>*</sup>, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>J. Chem. Theory Comput.</i> 20, 6813 (2024)</span></li>
+      <li><a class="title" href="https://doi.org/10.1016/j.cej.2024.154783">Fully resolved simulations of micro-unit composite fuel in hydroxyl-terminated polybutadiene (HTPB): Al@AP.</a>
+        <span class="authors"><b>X. Chang</b>, M. Wen, Q. Chu, K. H. Luo, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>Chem. Eng. J.</i> 497, 154783 (2024)</span></li>
+      <li><a class="title" href="https://doi.org/10.1021/acsami.4c01480"><i>Ab initio</i> driven exploration on the thermal properties of Al–Li alloy.</a>
+        <span class="authors"><b>X. Chang</b>, Y. Wu, Q. Chu, G. Zhang, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>ACS Appl. Mater. Interfaces</i> 16, 14954 (2024)</span></li>
+      <li><a class="title" href="https://doi.org/10.1039/d3cp00571b">Monitoring the melting behavior of boron nanoparticles using a neural network potential.</a>
+        <span class="authors"><b>X. Chang</b>, Q. Chu<sup>*</sup>, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>Phys. Chem. Chem. Phys.</i> 25, 12841 (2023)</span></li>
+      <li><a class="title" href="https://doi.org/10.14077/j.issn.1007-7812.202303015">Recent progress toward molecular modeling of energetic materials by using machine learning potential.</a>
+        <span class="authors"><b>X. Chang</b>, M. Wen, D. Zhang, Y. Wang, Q. Chu, T. Zhu, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>Chin. J. Explos. Propellants</i> 46 (2023) <span class="badge">Cover</span></span></li>
+      <li><a class="title" href="https://doi.org/10.1007/s11630-022-1614-9">Anisotropic combustion of aluminum nanoparticles in carbon dioxide and water flows.</a>
+        <span class="authors"><b>X. Chang</b>, Q. Chu, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>J. Therm. Sci.</i> 31, 867 (2022)</span></li>
+      <li><a class="title" href="https://doi.org/10.1021/acs.jpcc.1c08247">Revealing pressure effects in the anisotropic combustion of aluminum nanoparticles.</a>
+        <span class="authors"><b>X. Chang</b>, Q. Chu, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>J. Phys. Chem. C</i> 125, 28100 (2021)</span></li>
+      <li><a class="title" href="https://doi.org/10.1021/acs.jpcc.0c02876">Shock-induced anisotropic metal combustion.</a>
+        <span class="authors"><b>X. Chang</b>, Q. Chu, D. Chen<sup>*</sup></span>
+        <span class="venue"><i>J. Phys. Chem. C</i> 124, 13206 (2020) <span class="badge">Cover</span></span></li>
+    </ol>
+    <p class="more">Full list on <a href="https://scholar.google.com/citations?user=VoHh35YAAAAJ">Google Scholar</a>.</p>
+  </section>
+
+  <!-- ============ Talks ============ -->
+  <section id="talks">
+    <h2>Talks &amp; posters</h2>
+    <ul class="timeline">
+      <!-- Uncomment when ready:
+      <li><span class="date">2027</span><div><b>From subtle distortions to defect kinetics: machine-learned potentials for nitrogen-related defects in diamond.</b><br>Computational Methods for Defects in Solids Workshop, Cambridge, UK <span class="badge">Talk</span></div></li>
+      -->
+      <li><span class="date">2026</span><div><b>Machine-learned carbon interstitial defects in diamond.</b><br>36th International Conference on Diamond and Carbon Materials, San Sebastián, Spain <span class="badge">Talk</span></div></li>
+      <li><span class="date">2025</span><div><b>Atomistic insights into the micro-explosion combustion mechanism of Al–Li alloys.</b><br>15th Asia-Pacific Conference on Combustion, Singapore <span class="badge">Talk</span></div></li>
+      <li><span class="date">2024</span><div><b>Fully resolved simulations of micro-unit composite fuel in HTPB: Al@AP.</b><br>40th International Symposium on Combustion, Milan, Italy <span class="badge muted">Poster</span></div></li>
+      <li><span class="date">2023</span><div><b>Machine learning interatomic potential development for Al–Li alloy.</b><br>6th Forum on Computational Energetic Materials, Dalian, China <span class="badge muted">Poster</span></div></li>
+    </ul>
+  </section>
+
+  <!-- ============ Education / CV ============ -->
+  <section id="education">
+    <h2>Experience &amp; education</h2>
+    <ul class="timeline">
+      <li><span class="date">2025 – now</span><div><b>Postdoctoral Researcher</b>, Aalto University, Finland<br><span class="muted">with Prof. Tapio Ala-Nissila</span></div></li>
+      <li><span class="date">2021 – 2025</span><div><b>Ph.D.</b>, Beijing Institute of Technology, China<br><span class="muted">Thesis: Exploration of combustion mechanisms in novel composite energetic materials using machine learning potentials · with Prof. Dongping Chen</span></div></li>
+      <li><span class="date">2023 – 2024</span><div><b>Visiting Student</b>, Singapore University of Technology and Design &amp; A*STAR IHPC, Singapore<br><span class="muted">with Prof. Yee Sin Ang and Prof. Gang Zhang</span></div></li>
+      <li><span class="date">2018 – 2021</span><div><b>M.Sc.</b>, Beijing Institute of Technology, China</div></li>
+      <li><span class="date">2014 – 2018</span><div><b>B.Sc. in Safety Engineering</b>, China University of Mining and Technology (Beijing)</div></li>
+    </ul>
+
+    <h3 class="sub">Selected awards</h3>
+    <ul class="plain">
+      <li>Beijing Municipal Outstanding Graduate, 2025</li>
+      <li>National Scholarship, Ministry of Education of China, 2021 &amp; 2024</li>
+      <li>Grand Prize, First Beijing Virtual Simulation Creative Design Competition, 2023</li>
+      <li>Outstanding Master's Thesis Award, Beijing Institute of Technology, 2021</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap footer">
+  <p>© 2026 Xiaoya Chang · Helsinki, Finland</p>
+</footer>
+
+</body>
+</html>
