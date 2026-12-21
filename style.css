@@ -252,6 +252,7 @@ main > section.wrap.about { margin-top: 48px; }
   .card { padding: 22px 20px 20px; }
   .card-date { position: static; display: inline-block; margin-bottom: 10px; }
   .pub-grid { grid-template-columns: 1fr; }
+  .filters { border-radius: 16px; }
   .pub-body { padding: 16px 18px 20px; }
   .scroll-cue { display: none; }
   main > section.wrap { margin-top: 64px; }
