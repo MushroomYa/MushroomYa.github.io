@@ -18,7 +18,7 @@ document.querySelectorAll('.filters button').forEach((btn) => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.filters button').forEach((b) => b.classList.toggle('active', b === btn));
     const f = btn.dataset.filter;
-    document.querySelectorAll('.pub').forEach((p) => {
+    document.querySelectorAll('.pub-card').forEach((p) => {
       const show = f === 'all' || p.dataset.tags.split(' ').includes(f);
       p.classList.toggle('hidden', !show);
       if (show) p.classList.add('in');
