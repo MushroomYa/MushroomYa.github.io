@@ -1,4 +1,6 @@
-# Personal website
+# Xiaoya Chang — personal website
+
+🌐 **Live site: [https://mushroomya.github.io](https://mushroomya.github.io)**
 
 Static site served by GitHub Pages. Edit `index.html` (content) and `style.css` (look); no build step.
-To add a photo, put `photo.jpg` here and follow the comment in `index.html`.
+Publication figures are in `figs/`.
