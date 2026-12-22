@@ -359,3 +359,4 @@ h1{font-weight:600}
 @media (min-width: 901px) { .about-grid { grid-template-columns: 1.3fr 1fr; } .about-grid > div:first-child > p { font-size: 16.5px; } }
 .section-head { align-items: center; }
 .section-head .kicker { margin-bottom: 0; }
+.about-grid > div:first-child > p { text-align: justify; }
