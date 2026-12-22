@@ -332,3 +332,5 @@ h1{font-weight:600}
 .awards li { padding-right: 96px; }
 .awards li .yr { position: absolute; right: 0; top: 11px; font-style: normal; font-size: 13px; font-weight: 600; color: #8a5a12; white-space: nowrap; }
 .awards li .vr-stage { margin-right: -96px; }
+.awards li span.rank { display: inline; font-size: 14px; color: var(--muted); }
+.awards li > span:not(.rank), .awards li .vr-title { margin-right: -96px; }
