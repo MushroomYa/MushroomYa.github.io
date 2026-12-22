@@ -336,3 +336,4 @@ h1{font-weight:600}
 .awards li > span:not(.rank), .awards li .vr-title { margin-right: -96px; }
 .timeline p { font-size: 14px; }
 .timeline .t-note { font-size: 13.5px; }
+@media (min-width: 901px) { .about-grid { grid-template-columns: 1.75fr 1fr; gap: 40px; } }
