@@ -194,7 +194,7 @@ main > section.wrap.about { margin-top: 48px; }
 .talk p { margin: 0; font-size: 14px; color: var(--muted); }
 
 /* journey */
-.journey { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: start; }
+.journey { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
 .timeline { list-style: none; margin: 0; padding: 0 0 0 28px; position: relative; }
 .timeline::before { content: ""; position: absolute; left: 6px; top: 8px; bottom: 8px; width: 2px;
   background: linear-gradient(var(--accent), var(--accent-2), transparent); }
