@@ -157,7 +157,7 @@ main > section.wrap.about { margin-top: 48px; }
   background: transparent; color: var(--muted); transition: background .2s, color .2s; }
 .filters button:hover { color: var(--text); }
 .filters button.active { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; }
-.pub-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.pub-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
 .pub-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--card-line); border-radius: 22px;
   overflow: hidden; box-shadow: var(--shadow); transition: transform .3s cubic-bezier(.2, .7, .2, 1), box-shadow .3s; }
 .pub-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
@@ -259,26 +259,26 @@ main > section.wrap.about { margin-top: 48px; }
   main > section.wrap.about { margin-top: 32px; }
 }
 
-/* ---------- VR featured project ---------- */
-.vr-card { background: var(--card); border: 1px solid var(--card-line); border-radius: 24px; padding: 28px; box-shadow: var(--shadow); }
-.vr-head { display: grid; grid-template-columns: 1.1fr 1fr; gap: 12px 32px; align-items: end; margin-bottom: 24px; }
-.vr-head h3 { font-size: clamp(20px, 2.2vw, 26px); margin: 10px 0 0; line-height: 1.25; }
-.vr-tag { margin: 0; color: var(--muted); }
-.vr-tag b { color: var(--text); }
-.vr-stage { display: grid; grid-template-columns: 1fr minmax(160px, .62fr) 1fr; grid-template-areas: "a m b" "c m d"; gap: 18px; align-items: center; }
-.vr-stage figure { margin: 0; }
-.vr-clip { position: relative; border-radius: 16px; overflow: hidden; background: #1d1f14; aspect-ratio: 16 / 9; box-shadow: 0 6px 20px rgba(16, 32, 64, .14); }
-.vr-clip img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.vr-clip figcaption { position: absolute; left: 10px; top: 10px; padding: 4px 11px; border-radius: 999px; font-size: 13px; font-weight: 600;
-  color: #fff; background: rgba(10, 14, 28, .62); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-.vr-clip.a { grid-area: a; } .vr-clip.b { grid-area: b; } .vr-clip.c { grid-area: c; } .vr-clip.d { grid-area: d; }
-.vr-ctrl { grid-area: m; display: flex; justify-content: center; }
-.vr-ctrl img { width: 100%; max-width: 260px; height: auto; }
-.honors a { color: inherit; }
-@media (max-width: 820px) {
-  .vr-card { padding: 20px; }
-  .vr-head { grid-template-columns: 1fr; }
-  .vr-stage { grid-template-columns: 1fr 1fr; grid-template-areas: "m m" "a b" "c d"; gap: 12px; }
-  .vr-ctrl img { max-width: 200px; }
-  .vr-clip figcaption { font-size: 11.5px; padding: 3px 8px; left: 6px; top: 6px; }
+/* ---------- publications: one per row ---------- */
+@media (min-width: 821px) {
+  .pub-card { flex-direction: row; }
+  .pub-media { flex: 0 0 40%; aspect-ratio: auto; min-height: 230px; border-right: 1px solid var(--card-line); }
+  .pub-media img { position: absolute; inset: 0; }
+  .pub-body { padding: 22px 26px 22px; }
 }
+
+/* ---------- VR award (inside Honors) ---------- */
+.vr-award .vr-title { margin: 8px 0 12px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+.vr-award .vr-title i { color: var(--text); font-style: italic; }
+.vr-stage { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.vr-stage figure { margin: 0; }
+.vr-clip { position: relative; border-radius: 10px; overflow: hidden; background: #1d1f14; aspect-ratio: 16 / 9; }
+.vr-clip img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.vr-clip figcaption { position: absolute; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600;
+  color: #fff; background: rgba(10, 14, 28, .62); }
+.vr-clip:nth-child(1) figcaption { left: 6px; top: 6px; }
+.vr-clip:nth-child(2) figcaption { right: 6px; top: 6px; }
+.vr-clip:nth-child(3) figcaption { left: 6px; bottom: 6px; }
+.vr-clip:nth-child(4) figcaption { right: 6px; bottom: 6px; }
+.vr-ctrl { position: absolute; left: 50%; top: 50%; width: 40%; max-width: 190px; height: auto; transform: translate(-50%, -46%);
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .25)); pointer-events: none; }
