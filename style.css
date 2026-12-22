@@ -280,5 +280,5 @@ main > section.wrap.about { margin-top: 48px; }
 .vr-clip:nth-child(2) figcaption { right: 6px; top: 6px; }
 .vr-clip:nth-child(3) figcaption { left: 6px; bottom: 6px; }
 .vr-clip:nth-child(4) figcaption { right: 6px; bottom: 6px; }
-.vr-ctrl { position: absolute; left: 50%; top: 50%; width: 40%; max-width: 190px; height: auto; transform: translate(-50%, -46%);
+.vr-ctrl { position: absolute; left: 50%; top: 50%; width: 28%; max-width: 130px; height: auto; transform: translate(-50%, -46%);
   filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .25)); pointer-events: none; }
