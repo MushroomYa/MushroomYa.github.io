@@ -117,7 +117,7 @@ main > section.wrap.about { margin-top: 48px; }
 .kicker::after { content: ""; display: block; width: 52px; height: 4px; margin-top: 10px; border-radius: 4px;
   background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--accent-3)); }
 .section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; margin-bottom: 30px; }
-.section-sub { max-width: 460px; margin: 0; color: var(--muted); }
+.section-sub { max-width: 620px; margin: 0; color: var(--muted); }
 
 /* about */
 .about-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 48px; align-items: start; }
