@@ -329,3 +329,6 @@ h1{font-weight:600}
 .awards li::before { content: ""; left: -1px; top: 10px; width: 22px; height: 22px; background: #b7791f;
   -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; }
 .about-grid .interest-card .tools { font-size: 14px; color: var(--muted); }
+.awards li { padding-right: 96px; }
+.awards li .yr { position: absolute; right: 0; top: 11px; font-style: normal; font-size: 13px; font-weight: 600; color: #8a5a12; white-space: nowrap; }
+.awards li .vr-stage { margin-right: -96px; }
