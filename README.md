@@ -12,6 +12,7 @@ assets/
   img/portrait.jpg            hero photo
   img/publications/           one figure per paper, named <year>-<topic>.jpg
   img/vr/                     VR demo GIFs and controller image (Honors section)
+  cv/Xiaoya_Chang_CV.pdf      public CV (no phone or referee contacts); replace after each CV update
 .nojekyll                     serve files as-is (no Jekyll processing)
 ```
 
