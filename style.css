@@ -361,3 +361,5 @@ h1{font-weight:600}
 .section-head .kicker { margin-bottom: 0; }
 .about-grid > div:first-child > p { text-align: justify; }
 .pub-summary { text-align: justify; }
+.vr-award .vr-title { font-size: 13px; }
+@media (min-width: 1000px) { .vr-award .vr-title { white-space: nowrap; } }
