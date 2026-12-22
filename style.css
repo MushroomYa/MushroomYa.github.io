@@ -131,7 +131,7 @@ main > section.wrap.about { margin-top: 48px; }
 .tools { margin: 0; color: var(--muted); font-size: 14.5px; }
 
 /* research cards */
-.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { position: relative; background: var(--card); border: 1px solid var(--card-line); border-radius: 22px; padding: 28px 28px 24px;
   box-shadow: var(--shadow); transition: transform .3s cubic-bezier(.2, .7, .2, 1), box-shadow .3s; overflow: hidden; }
 .card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--accent-3));
@@ -233,6 +233,7 @@ main > section.wrap.about { margin-top: 48px; }
 
 /* ================= RESPONSIVE ================= */
 @media (max-width: 900px) {
+  .cards { grid-template-columns: 1fr; }
   #lattice { -webkit-mask-image: none; mask-image: none; opacity: .7; }
   .hero .hero-inner { grid-template-columns: 1fr; gap: 28px; padding-top: 96px; padding-bottom: 72px; }
   .portrait { grid-column: 1; grid-row: 1; text-align: left; }
