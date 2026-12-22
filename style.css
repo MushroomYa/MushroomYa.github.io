@@ -360,3 +360,4 @@ h1{font-weight:600}
 .section-head { align-items: center; }
 .section-head .kicker { margin-bottom: 0; }
 .about-grid > div:first-child > p { text-align: justify; }
+.pub-summary { text-align: justify; }
