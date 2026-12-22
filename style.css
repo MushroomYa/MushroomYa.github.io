@@ -328,3 +328,4 @@ h1{font-weight:600}
 .awards li { --ico: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%202h4l2%205M17%202h-4l-2%205%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2215%22%20r%3D%226%22/%3E%3Cpath%20d%3D%22m12%2012%201%202%202%20.3-1.5%201.4.4%202.1-1.9-1-1.9%201%20.4-2.1L9%2014.3l2-.3z%22%20fill%3D%22black%22%20stroke-width%3D%221%22/%3E%3C/svg%3E"); }
 .awards li::before { content: ""; left: -1px; top: 10px; width: 22px; height: 22px; background: #b7791f;
   -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; }
+.about-grid .interest-card .tools { font-size: 14px; color: var(--muted); }
