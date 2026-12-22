@@ -29,7 +29,6 @@ body {
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 ::selection { background: #f3dfb8; color: var(--text); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 .hero ::selection, .footer ::selection { background: rgba(233, 194, 122, .35); color: #fff; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 h1, h2, h3 { font-family: Newsreader, Georgia, serif; letter-spacing: -.005em; }
