@@ -334,3 +334,5 @@ h1{font-weight:600}
 .awards li .vr-stage { margin-right: -96px; }
 .awards li span.rank { display: inline; font-size: 14px; color: var(--muted); }
 .awards li > span:not(.rank), .awards li .vr-title { margin-right: -96px; }
+.timeline p { font-size: 14px; }
+.timeline .t-note { font-size: 13.5px; }
